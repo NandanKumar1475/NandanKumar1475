@@ -1,32 +1,44 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Nandan Kumar — full-stack development, Java and Unity C#" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Nandan Kumar — game development with Unity and Unreal Engine" width="100%" />
 </p>
 
 <h1 align="center">Nandan Kumar</h1>
 
 <p align="center">
-  <strong>Full-Stack Developer · TypeScript · Java / Spring Boot · Unity C#</strong>
+  <strong>Game Developer · Unity · Unreal Engine</strong>
 </p>
 
 <p align="center">
-  Building practical web applications and Unity learning projects, with an interest in interactive 3D and XR.
+  Building games and interactive experiences with Unity and Unreal Engine; full-stack software is an additional strength.
 </p>
 
 ## About
 
-I work across frontend and backend development, from React and TypeScript interfaces to Java/Spring services. My public projects include a bakery workspace and storefront platform, a student productivity app with a Three.js/WebXR study-room experiment, and Unity/C# learning work.
+Game development is my primary focus, with Unity and Unreal Engine. The public code linked here currently shows Unity/C# gameplay experiments; I also build full-stack web applications, including BakeFlow and StudentOS.
 
-I’m interested in real-time 3D and XR. The WebXR work linked here is an experimental feature inside StudentOS; I don’t present it as a separate shipped XR product.
+The WebXR study-room experiment is part of StudentOS, not a separate shipped XR product. I’ll add an Unreal project link when I have a public repository that demonstrates that work.
 
 ## Engineering focus
 
-- **Web applications:** TypeScript, JavaScript, React, Next.js, and Vite
-- **Backend and data:** Java, Spring Boot, Spring Security, JPA, PostgreSQL, and SQLite
+- **Game development:** Unity and Unreal Engine
+- **Public gameplay examples:** Unity/C# mechanics and mesh-deformation experiments
 - **Interactive 3D/XR:** Three.js and WebXR in the StudentOS study-room experiment
-- **Game development practice:** C# and Unity
-- **Exploring:** real-time 3D and rendering
+- **Additional web development:** TypeScript, JavaScript, React, Next.js, and Vite
+- **Additional backend and data:** Java, Spring Boot, Spring Security, JPA, PostgreSQL, and SQLite
 
 ## Featured projects
+
+### [Unity](https://github.com/NandanKumar1475/Unity)
+
+A learning repository of Unity concepts and C# gameplay examples, including drill mechanics and mesh-deformation experiments. It is a study archive, not a complete importable Unity project.
+
+**Stack:** Unity, C#
+
+### [student-os](https://github.com/NandanKumar1475/student-os)
+
+A student productivity app with tasks, notes, targets, analytics, and an experimental Three.js/WebXR study room, built with a React/Vite client and a Spring Boot backend. This is an additional full-stack project, not a game.
+
+**Stack:** JavaScript, React, Vite, Three.js, WebXR, Java, Spring Boot, PostgreSQL
 
 ### [BakeFlow](https://github.com/NandanKumar1475/BakeFlow)
 
@@ -34,42 +46,30 @@ A bakery workspace and storefront project with hosted workflows, independent men
 
 **Stack:** TypeScript, React, Node.js, SQLite, Netlify
 
-### [student-os](https://github.com/NandanKumar1475/student-os)
-
-A student productivity app with tasks, notes, targets, analytics, and an experimental Three.js/WebXR study room, built with a React/Vite client and a Spring Boot backend.
-
-**Stack:** JavaScript, React, Vite, Three.js, WebXR, Java, Spring Boot, PostgreSQL
-
-### [Unity](https://github.com/NandanKumar1475/Unity)
-
-A learning repository of Unity concepts and C# examples, including drill mechanics and mesh-deformation experiments.
-
-**Stack:** C#, Unity
-
-### [TCS-NQT](https://github.com/NandanKumar1475/TCS-NQT)
-
-A single-page dashboard for exploring assessment-pattern hypotheses across coding, aptitude, reasoning, verbal, and SQL sections. Its scores are presented as exploratory because the repository does not include linked source reports or a reproducible scoring method.
-
-**Stack:** HTML, JavaScript, Tailwind CSS, Chart.js
-
 ## Technology stack
 
-### Languages and frontend
+### Game development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,unreal,cs" alt="Unity, Unreal Engine, and C#" />
+</p>
+
+### Interactive 3D and XR
+
+<p>
+  <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" />
+</p>
+
+### Additional web development
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs" alt="TypeScript, JavaScript, React, and Next.js" />
 </p>
 
-### Backend and data
+### Additional backend and data
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,sqlite" alt="Java, Spring, PostgreSQL, and SQLite" />
-</p>
-
-### Interactive 3D and Unity
-
-<p>
-  <img src="https://skillicons.dev/icons?i=threejs,cs,unity" alt="Three.js, C#, and Unity" />
 </p>
 
 ### Tools
