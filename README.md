@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Nandan Kumar — game development with Unity and Unreal Engine" width="100%" />
+  <img src="./assets/profile-banner-game-dev.svg" alt="Nandan Kumar — game developer focused on Unity and Unreal Engine" width="100%" />
 </p>
 
 <h1 align="center">Nandan Kumar</h1>
