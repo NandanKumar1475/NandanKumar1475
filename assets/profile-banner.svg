@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title description">
+  <title id="title">Nandan Kumar — Full-Stack Development</title>
+  <desc id="description">A dark navy banner with a subtle technical grid, teal geometry, and a focus on web development, Java, and Unity C#.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111d2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity=".35"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#94a3b8" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1500" height="500" fill="url(#background)"/>
+  <rect width="1500" height="500" fill="url(#grid)"/>
+  <path d="M910 500 1190 70l310 160v270" fill="none" stroke="url(#accent)" stroke-opacity=".35" stroke-width="2"/>
+  <path d="m1080 500 240-350 180 92" fill="none" stroke="#5eead4" stroke-opacity=".28" stroke-width="1.5"/>
+  <circle cx="1190" cy="70" r="7" fill="#5eead4"/>
+  <circle cx="1320" cy="150" r="5" fill="#93c5fd"/>
+  <circle cx="1220" cy="500" r="5" fill="#5eead4"/>
+  <path d="M1030 76h95M1030 88h58M1360 355h78M1360 367h46" stroke="#94a3b8" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="104" y="106" width="4" height="284" rx="2" fill="url(#accent)"/>
+  <text x="144" y="220" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="650" letter-spacing="1">NANDAN KUMAR</text>
+  <text x="147" y="276" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="3">FULL-STACK DEVELOPMENT</text>
+  <text x="147" y="326" fill="#5eead4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="1.4">TYPESCRIPT  ·  JAVA / SPRING  ·  UNITY C#</text>
+  <text x="147" y="365" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" letter-spacing=".8">Exploring interactive 3D and XR</text>
+</svg>
